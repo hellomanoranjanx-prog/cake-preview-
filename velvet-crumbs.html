@@ -1,0 +1,1786 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Velvet Crumbs | Luxury Handcrafted Cakes &amp; Bespoke Patisserie, Mumbai</title>
+<meta name="description" content="Velvet Crumbs is a Mumbai atelier crafting luxury handcrafted wedding cakes, birthday cakes, custom cakes, cupcakes and dessert boxes. Same-day delivery, bespoke design, fresh ingredients.">
+<meta name="keywords" content="luxury cakes, wedding cakes Mumbai, custom cakes, birthday cakes, cupcakes, dessert boxes, bespoke patisserie">
+<meta property="og:title" content="Velvet Crumbs — Crafted for Life's Sweetest Moments">
+<meta property="og:description" content="Luxury handcrafted cakes for weddings, birthdays, and celebrations.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#FBF5EC">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,450;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%23F1E6D6'/%3E%3Cpath d='M30 65 Q50 80 70 65 L70 50 Q50 40 30 50 Z' fill='%23C7A256'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Bakery",
+  "name": "Velvet Crumbs",
+  "description": "Luxury handcrafted cakes for weddings, birthdays, and celebrations.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "14 Linking Road",
+    "addressLocality": "Bandra West, Mumbai",
+    "addressRegion": "Maharashtra",
+    "postalCode": "400050",
+    "addressCountry": "IN"
+  },
+  "openingHours": "Tu-Su 10:00-20:00",
+  "telephone": "+91-98765-43210",
+  "sameAs": ["https://instagram.com/velvetcrumbs.studio"]
+}
+</script>
+<style>
+/* ============================================================
+   VELVET CRUMBS — design tokens
+   ============================================================ */
+:root{
+  --ivory:#FBF5EC;
+  --ivory-deep:#F6EDE1;
+  --cream:#F1E6D5;
+  --blush:#EFC4CB;
+  --blush-deep:#DD9BA8;
+  --blush-soft:#F8E3E7;
+  --cocoa:#3A2A2C;
+  --cocoa-soft:#7A5C5E;
+  --cocoa-faint:#A78B8C;
+  --gold:#C7A256;
+  --gold-light:#EBDBAC;
+  --gold-deep:#A07D38;
+  --white:#FFFFFF;
+  --glass-bg:rgba(255,255,255,.46);
+  --glass-bg-strong:rgba(255,255,255,.7);
+  --glass-border:rgba(255,255,255,.65);
+  --shadow-soft:0 24px 70px -25px rgba(58,42,44,.30);
+  --shadow-lift:0 18px 40px -16px rgba(58,42,44,.28);
+  --radius-xl:36px;
+  --radius-lg:28px;
+  --radius-md:18px;
+  --radius-sm:10px;
+  --ease:cubic-bezier(.16,.84,.44,1);
+  --ease-soft:cubic-bezier(.22,.61,.36,1);
+  --font-display:'Fraunces',serif;
+  --font-body:'Manrope',sans-serif;
+  --container:1240px;
+}
+
+*,*::before,*::after{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  background:var(--ivory);
+  color:var(--cocoa);
+  font-family:var(--font-body);
+  font-weight:400;
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+body.lock{overflow:hidden;}
+img,svg{max-width:100%;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font-family:inherit;}
+ul{margin:0;padding:0;list-style:none;}
+h1,h2,h3,h4{font-family:var(--font-display);font-weight:600;margin:0;color:var(--cocoa);}
+p{margin:0;}
+.container{max-width:var(--container);margin:0 auto;padding:0 22px;}
+@media(min-width:768px){.container{padding:0 40px;}}
+
+::selection{background:var(--gold-light);color:var(--cocoa);}
+:focus-visible{outline:2px solid var(--gold-deep);outline-offset:3px;border-radius:4px;}
+
+.skip-link{
+  position:absolute;left:-999px;top:0;background:var(--cocoa);color:var(--ivory);
+  padding:10px 18px;border-radius:0 0 8px 0;z-index:9999;
+}
+.skip-link:focus{left:0;}
+
+/* ---------- eyebrow / section title ---------- */
+.eyebrow{
+  display:inline-flex;align-items:center;gap:10px;
+  font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--gold-deep);font-weight:700;margin-bottom:14px;
+}
+.eyebrow::before{content:'';width:22px;height:1px;background:var(--gold-deep);display:inline-block;}
+.section-title{
+  font-size:clamp(2rem,5vw,3.2rem);
+  line-height:1.05;
+  letter-spacing:-.01em;
+  margin-bottom:16px;
+}
+.section-sub{
+  max-width:560px;color:var(--cocoa-soft);font-size:1.02rem;font-weight:400;
+}
+.section-head{margin-bottom:48px;}
+.section-head.center{text-align:center;margin-inline:auto;display:flex;flex-direction:column;align-items:center;}
+section{position:relative;padding:96px 0;}
+@media(min-width:768px){section{padding:140px 0;}}
+
+/* ---------- reveal ---------- */
+.reveal{opacity:0;transform:translateY(36px);transition:opacity .9s var(--ease-soft),transform .9s var(--ease-soft);}
+.reveal.visible{opacity:1;transform:translateY(0);}
+.reveal-stagger > *{transition-delay:calc(var(--i,0) * 90ms);}
+
+/* ---------- glass ---------- */
+.glass{
+  background:var(--glass-bg);
+  backdrop-filter:blur(18px) saturate(140%);
+  -webkit-backdrop-filter:blur(18px) saturate(140%);
+  border:1px solid var(--glass-border);
+  box-shadow:var(--shadow-soft);
+}
+
+/* ---------- buttons ---------- */
+.btn{
+  position:relative;overflow:hidden;
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  padding:16px 32px;border-radius:999px;border:1px solid transparent;
+  font-weight:600;font-size:.92rem;letter-spacing:.01em;cursor:pointer;
+  transition:transform .45s var(--ease),box-shadow .45s var(--ease),background .3s,color .3s,border-color .3s;
+  white-space:nowrap;
+}
+.btn:active{transform:scale(.96);}
+.btn-primary{
+  background:linear-gradient(135deg,var(--gold-light),var(--gold) 55%,var(--gold-deep));
+  color:#3a2a18;box-shadow:0 14px 30px -10px rgba(160,125,56,.55);
+}
+.btn-primary:hover{box-shadow:0 18px 40px -10px rgba(160,125,56,.7);transform:translateY(-2px);}
+.btn-ghost{
+  background:var(--glass-bg);border:1px solid rgba(58,42,44,.18);color:var(--cocoa);
+  backdrop-filter:blur(10px);
+}
+.btn-ghost:hover{background:var(--white);border-color:var(--gold);transform:translateY(-2px);}
+.btn-dark{background:var(--cocoa);color:var(--ivory);}
+.btn-dark:hover{background:#2a1e20;transform:translateY(-2px);}
+.btn-sm{padding:11px 20px;font-size:.8rem;}
+.btn .ripple{
+  position:absolute;border-radius:50%;background:rgba(255,255,255,.55);
+  transform:scale(0);animation:rippleAnim .6s ease-out;pointer-events:none;
+}
+@keyframes rippleAnim{to{transform:scale(3.2);opacity:0;}}
+
+/* ---------- cursor ---------- */
+.cursor-dot,.cursor-ring{
+  position:fixed;top:0;left:0;pointer-events:none;z-index:9998;
+  border-radius:50%;transform:translate(-50%,-50%);
+}
+.cursor-dot{width:7px;height:7px;background:var(--gold-deep);}
+.cursor-ring{width:34px;height:34px;border:1.5px solid var(--gold-deep);opacity:.55;transition:width .25s var(--ease),height .25s var(--ease),opacity .25s;}
+.cursor-ring.grow{width:60px;height:60px;opacity:.85;background:rgba(199,162,86,.12);}
+@media(pointer:coarse){.cursor-dot,.cursor-ring{display:none;}}
+
+/* ---------- progress bar ---------- */
+.scroll-progress{
+  position:fixed;top:0;left:0;height:3px;width:0%;
+  background:linear-gradient(90deg,var(--blush-deep),var(--gold));
+  z-index:9999;transition:width .08s linear;
+}
+
+/* ---------- particles ---------- */
+.particles{position:fixed;inset:0;pointer-events:none;z-index:1;overflow:hidden;}
+.particle{
+  position:absolute;border-radius:50%;background:radial-gradient(circle,var(--gold-light),transparent 70%);
+  opacity:.6;animation:drift linear infinite;
+}
+@keyframes drift{
+  0%{transform:translateY(0) translateX(0);opacity:0;}
+  10%{opacity:.6;}
+  90%{opacity:.4;}
+  100%{transform:translateY(-110vh) translateX(20px);opacity:0;}
+}
+
+/* ---------- nav ---------- */
+.nav{
+  position:fixed;top:0;left:0;right:0;z-index:500;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:22px 22px;transition:background .45s var(--ease),box-shadow .45s var(--ease),padding .45s var(--ease);
+}
+@media(min-width:768px){.nav{padding:28px 40px;}}
+.nav.scrolled{
+  background:rgba(251,245,236,.78);backdrop-filter:blur(16px) saturate(160%);
+  box-shadow:0 8px 30px -16px rgba(58,42,44,.25);padding:14px 22px;
+}
+@media(min-width:768px){.nav.scrolled{padding:16px 40px;}}
+.logo{display:flex;align-items:center;gap:10px;font-family:var(--font-display);font-size:1.3rem;font-weight:600;}
+.logo svg{width:30px;height:30px;}
+.nav-links{display:none;gap:34px;align-items:center;}
+@media(min-width:900px){.nav-links{display:flex;}}
+.nav-links a{
+  font-size:.86rem;font-weight:600;letter-spacing:.02em;color:var(--cocoa);
+  position:relative;padding:4px 0;
+}
+.nav-links a::after{
+  content:'';position:absolute;left:0;bottom:-2px;height:1.5px;width:0;background:var(--gold-deep);
+  transition:width .35s var(--ease);
+}
+.nav-links a:hover::after{width:100%;}
+.nav-right{display:flex;align-items:center;gap:14px;}
+.nav-cta{display:none;}
+@media(min-width:900px){.nav-cta{display:inline-flex;}}
+.hamburger{
+  display:flex;flex-direction:column;justify-content:center;gap:5px;width:38px;height:38px;
+  border-radius:50%;border:1px solid rgba(58,42,44,.18);background:var(--glass-bg);cursor:pointer;
+  align-items:center;
+}
+@media(min-width:900px){.hamburger{display:none;}}
+.hamburger span{width:16px;height:1.5px;background:var(--cocoa);transition:transform .3s,opacity .3s;}
+.hamburger.open span:nth-child(1){transform:translateY(6.5px) rotate(45deg);}
+.hamburger.open span:nth-child(2){opacity:0;}
+.hamburger.open span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg);}
+
+.mobile-menu{
+  position:fixed;inset:0;z-index:480;background:var(--ivory-deep);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;
+  transform:translateY(-100%);transition:transform .55s var(--ease);
+}
+.mobile-menu.open{transform:translateY(0);}
+.mobile-menu a{font-family:var(--font-display);font-size:1.7rem;}
+
+/* ============================================================
+   HERO
+   ============================================================ */
+.hero{
+  min-height:100vh;display:flex;align-items:center;position:relative;
+  padding-top:120px;padding-bottom:60px;overflow:hidden;
+}
+.hero-bg-blob{
+  position:absolute;border-radius:50%;filter:blur(60px);z-index:0;opacity:.55;
+}
+.hero-bg-blob.b1{width:480px;height:480px;background:radial-gradient(circle,var(--blush),transparent 70%);top:-120px;left:-160px;}
+.hero-bg-blob.b2{width:420px;height:420px;background:radial-gradient(circle,var(--gold-light),transparent 70%);bottom:-160px;right:-120px;}
+.hero-inner{
+  position:relative;z-index:2;display:grid;gap:50px;width:100%;
+}
+@media(min-width:980px){.hero-inner{grid-template-columns:1.05fr .95fr;align-items:center;}}
+.hero-copy h1{
+  font-size:clamp(2.6rem,7.2vw,4.6rem);line-height:1.02;letter-spacing:-.015em;margin-bottom:22px;
+}
+.hero-copy h1 em{font-style:italic;font-weight:500;color:var(--gold-deep);}
+.hero-copy p.lead{font-size:1.12rem;color:var(--cocoa-soft);max-width:460px;margin-bottom:34px;}
+.hero-ctas{display:flex;gap:16px;flex-wrap:wrap;}
+.hero-trust{display:flex;gap:26px;margin-top:46px;flex-wrap:wrap;}
+.hero-trust div{display:flex;flex-direction:column;}
+.hero-trust strong{font-family:var(--font-display);font-size:1.5rem;color:var(--cocoa);}
+.hero-trust span{font-size:.75rem;color:var(--cocoa-soft);letter-spacing:.04em;}
+
+.scroll-cue{
+  position:absolute;left:50%;bottom:18px;transform:translateX(-50%);
+  display:flex;flex-direction:column;align-items:center;gap:8px;z-index:3;
+  font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--cocoa-soft);
+}
+.scroll-cue .line{width:1px;height:34px;background:linear-gradient(var(--gold-deep),transparent);position:relative;overflow:hidden;}
+.scroll-cue .line::after{content:'';position:absolute;top:-100%;left:0;width:100%;height:100%;background:var(--gold-deep);animation:cueMove 1.8s ease-in-out infinite;}
+@keyframes cueMove{0%{top:-100%;}60%{top:100%;}100%{top:100%;}}
+
+/* ---------- 3D CAKE ---------- */
+.cake-scene-wrap{position:relative;display:flex;justify-content:center;perspective:1600px;min-height:380px;}
+.cake-scene{transform:scale(1);transition:transform .6s var(--ease-soft);}
+.cake{
+  position:relative;transform-style:preserve-3d;
+  transform:rotateX(10deg) rotateY(var(--ry,0deg));
+  transition:transform .25s linear;
+  width:260px;
+}
+.tier{position:relative;margin:0 auto;transform-style:preserve-3d;}
+.tier-top{
+  border-radius:50%;height:26px;position:relative;z-index:2;
+  background:linear-gradient(180deg,var(--frost-top,#FFF7E8) 0%,var(--frost-side,#FBEFD8) 100%);
+  box-shadow:inset 0 -6px 10px rgba(0,0,0,.06);
+}
+.tier-body{
+  position:relative;margin-top:-13px;border-radius:0 0 16px 16px;z-index:1;
+  background:linear-gradient(100deg,var(--frost-side,#FBEFD8) 0%,#fff 18%,var(--frost-side,#FBEFD8) 45%,var(--frost-shadow,#E9D3AE) 100%);
+  box-shadow:0 14px 24px -10px rgba(58,42,44,.25);
+}
+.tier-drip{position:absolute;top:-2px;left:0;width:100%;height:20px;color:var(--drip,#D8B978);opacity:0;transition:opacity .4s;}
+.cake.style-drip .tier-drip{opacity:1;}
+.tier-1 .tier-top,.tier-1 .tier-body{width:240px;}
+.tier-1 .tier-body{height:78px;}
+.tier-2{top:-13px;}
+.tier-2 .tier-top,.tier-2 .tier-body{width:188px;}
+.tier-2 .tier-body{height:64px;}
+.tier-3{top:-26px;}
+.tier-3 .tier-top,.tier-3 .tier-body{width:138px;}
+.tier-3 .tier-body{height:54px;}
+.cake.style-ruffle .tier-body{
+  background-image:radial-gradient(circle at 12px 4px,rgba(255,255,255,.65) 5px,transparent 6px),
+    linear-gradient(100deg,var(--frost-side,#FBEFD8) 0%,#fff 18%,var(--frost-side,#FBEFD8) 45%,var(--frost-shadow,#E9D3AE) 100%);
+  background-size:24px 16px,100% 100%;
+}
+.topper{position:absolute;top:-46px;left:50%;transform:translateX(-50%);width:140px;height:70px;z-index:5;}
+.topper .deco{position:absolute;width:34px;height:34px;opacity:0;transform:scale(.4) translateY(8px);transition:opacity .45s var(--ease),transform .45s var(--ease);}
+.topper .deco.active{opacity:1;transform:scale(1) translateY(0);}
+.deco-flower{left:6px;top:6px;color:var(--blush-deep);}
+.deco-goldleaf{left:50px;top:-6px;color:var(--gold-deep);width:30px;height:46px;}
+.deco-macaron{right:36px;top:2px;color:var(--blush);}
+.deco-berries{right:0;top:18px;color:#9C2B3A;}
+.cake-shadow{
+  width:240px;height:34px;margin:14px auto 0;border-radius:50%;
+  background:radial-gradient(ellipse,rgba(58,42,44,.22),transparent 72%);
+  filter:blur(4px);
+}
+
+.float-deco{position:absolute;color:var(--gold-deep);opacity:.9;animation:floaty 6s ease-in-out infinite;}
+.float-deco.pink{color:var(--blush-deep);}
+@keyframes floaty{0%,100%{transform:translateY(0) rotate(0deg);}50%{transform:translateY(-18px) rotate(6deg);}}
+.fd1{top:6%;left:4%;width:46px;animation-duration:7s;}
+.fd2{top:18%;right:0%;width:38px;animation-duration:5.5s;animation-delay:.4s;}
+.fd3{bottom:10%;left:0%;width:42px;animation-duration:6.5s;animation-delay:.8s;}
+.fd4{bottom:24%;right:6%;width:30px;animation-duration:5s;animation-delay:.2s;}
+.fd5{top:48%;left:-2%;width:28px;animation-duration:8s;animation-delay:1.2s;}
+
+/* ============================================================
+   SIGNATURE COLLECTION
+   ============================================================ */
+.collection-grid{display:grid;gap:22px;grid-template-columns:1fr;}
+@media(min-width:640px){.collection-grid{grid-template-columns:repeat(2,1fr);}}
+@media(min-width:1080px){.collection-grid{grid-template-columns:repeat(5,1fr);}}
+.collection-card{
+  position:relative;border-radius:var(--radius-lg);overflow:hidden;height:340px;
+  display:flex;flex-direction:column;justify-content:flex-end;padding:26px;
+  cursor:pointer;isolation:isolate;
+  transition:transform .55s var(--ease-soft),box-shadow .55s var(--ease-soft);
+}
+@media(min-width:1080px){.collection-card:nth-child(odd){height:380px;}.collection-card:nth-child(even){height:330px;align-self:end;}}
+.collection-card::before{
+  content:'';position:absolute;inset:0;z-index:0;background:var(--card-bg);
+}
+.collection-card::after{
+  content:'';position:absolute;inset:0;z-index:1;
+  background:linear-gradient(180deg,rgba(58,42,44,0) 35%,rgba(40,26,28,.78) 100%);
+}
+.collection-card .glow{
+  position:absolute;inset:-40%;z-index:1;background:radial-gradient(circle at 50% 30%,rgba(255,255,255,.55),transparent 60%);
+  opacity:0;transition:opacity .5s var(--ease);
+}
+.collection-card:hover{transform:translateY(-12px) scale(1.03);box-shadow:0 36px 70px -24px rgba(58,42,44,.4);z-index:3;}
+.collection-card:hover .glow{opacity:.5;}
+.collection-card-content{position:relative;z-index:2;color:var(--ivory);}
+.collection-card-content .num{font-size:.72rem;letter-spacing:.18em;color:var(--gold-light);text-transform:uppercase;margin-bottom:8px;display:block;}
+.collection-card-content h3{font-size:1.5rem;color:var(--ivory);margin-bottom:6px;}
+.collection-card-content p{font-size:.86rem;color:rgba(255,255,255,.82);max-width:220px;}
+.collection-card-content .arrow{
+  display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;
+  border:1px solid rgba(255,255,255,.5);margin-top:14px;transition:background .35s,transform .35s;
+}
+.collection-card:hover .arrow{background:var(--gold);border-color:var(--gold);transform:rotate(45deg);}
+
+/* ============================================================
+   BEST SELLERS
+   ============================================================ */
+.bestseller-grid{display:grid;gap:24px;grid-template-columns:1fr;}
+@media(min-width:640px){.bestseller-grid{grid-template-columns:repeat(2,1fr);}}
+@media(min-width:1080px){.bestseller-grid{grid-template-columns:repeat(3,1fr);}}
+.product-card{
+  border-radius:var(--radius-lg);padding:0 0 24px;overflow:hidden;
+  background:var(--white);border:1px solid rgba(58,42,44,.07);
+  transition:transform .45s var(--ease-soft),box-shadow .45s var(--ease-soft);
+  display:flex;flex-direction:column;
+}
+.product-card:hover{transform:translateY(-10px);box-shadow:var(--shadow-soft);}
+.product-thumb{
+  height:220px;position:relative;display:flex;align-items:center;justify-content:center;
+  background:var(--thumb-bg);overflow:hidden;
+}
+.product-thumb .skeleton{position:absolute;inset:0;background:linear-gradient(100deg,#eee2 20%,#fff7 50%,#eee2 80%);background-size:200% 100%;animation:shimmer 1.4s infinite;}
+@keyframes shimmer{0%{background-position:200% 0;}100%{background-position:-200% 0;}}
+.product-thumb svg{width:96px;height:96px;position:relative;z-index:2;opacity:0;transform:scale(.7);transition:opacity .5s var(--ease),transform .5s var(--ease);}
+.product-thumb.loaded .skeleton{opacity:0;}
+.product-thumb.loaded svg{opacity:1;transform:scale(1);}
+.badge{
+  position:absolute;top:14px;left:14px;background:var(--cocoa);color:var(--ivory);
+  font-size:.66rem;letter-spacing:.08em;text-transform:uppercase;padding:5px 11px;border-radius:999px;z-index:3;
+}
+.product-info{padding:22px 22px 0;flex:1;display:flex;flex-direction:column;}
+.product-info h3{font-size:1.18rem;margin-bottom:6px;}
+.product-info p{font-size:.86rem;color:var(--cocoa-soft);margin-bottom:14px;}
+.product-meta{display:flex;align-items:center;justify-content:space-between;margin-top:auto;margin-bottom:16px;}
+.price{font-family:var(--font-display);font-size:1.25rem;color:var(--gold-deep);font-weight:600;}
+.rating{display:flex;align-items:center;gap:5px;font-size:.82rem;color:var(--cocoa-soft);}
+.rating svg{width:13px;height:13px;color:var(--gold);}
+.product-card .btn{margin:0 22px;}
+
+/* ============================================================
+   WHY CHOOSE US
+   ============================================================ */
+.why-grid{display:grid;gap:20px;grid-template-columns:1fr;}
+@media(min-width:640px){.why-grid{grid-template-columns:repeat(2,1fr);}}
+@media(min-width:1080px){.why-grid{grid-template-columns:repeat(4,1fr);}}
+.why-card{
+  padding:34px 26px;border-radius:var(--radius-lg);text-align:left;
+  transition:transform .4s var(--ease-soft);
+}
+.why-card:hover{transform:translateY(-8px);}
+.why-icon{
+  width:54px;height:54px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(135deg,var(--blush-soft),var(--gold-light));margin-bottom:18px;
+}
+.why-icon svg{width:26px;height:26px;color:var(--gold-deep);}
+.why-card .count{font-family:var(--font-display);font-size:2.1rem;color:var(--cocoa);display:block;margin-bottom:4px;}
+.why-card .label{font-size:.92rem;color:var(--cocoa-soft);}
+
+/* ============================================================
+   GALLERY
+   ============================================================ */
+.marquee{width:100%;overflow:hidden;margin-bottom:40px;}
+.marquee-track{display:flex;gap:18px;width:max-content;animation:marqueeScroll 32s linear infinite;}
+.marquee:hover .marquee-track{animation-play-state:paused;}
+@keyframes marqueeScroll{from{transform:translateX(0);}to{transform:translateX(-50%);}}
+.marquee-item{
+  width:220px;height:150px;border-radius:var(--radius-md);flex-shrink:0;position:relative;overflow:hidden;
+  background:var(--mq-bg);display:flex;align-items:center;justify-content:center;
+  transition:transform .4s var(--ease-soft);
+}
+.marquee-item:hover{transform:scale(1.06);}
+.marquee-item svg{width:60px;height:60px;opacity:.9;}
+
+.masonry{column-count:1;column-gap:18px;}
+@media(min-width:640px){.masonry{column-count:2;}}
+@media(min-width:1024px){.masonry{column-count:3;}}
+.masonry-item{
+  break-inside:avoid;margin-bottom:18px;border-radius:var(--radius-md);overflow:hidden;cursor:pointer;
+  position:relative;background:var(--mi-bg);
+}
+.masonry-item img,.masonry-item .art{width:100%;display:flex;align-items:center;justify-content:center;}
+.masonry-item .art{height:var(--h,220px);}
+.masonry-item .art svg{width:50%;transition:transform .6s var(--ease-soft);}
+.masonry-item:hover .art svg{transform:scale(1.12) rotate(2deg);}
+.masonry-caption{
+  position:absolute;left:0;bottom:0;right:0;padding:16px;
+  background:linear-gradient(180deg,transparent,rgba(40,26,28,.78));
+  color:var(--ivory);opacity:0;transition:opacity .35s;font-size:.82rem;
+}
+.masonry-item:hover .masonry-caption{opacity:1;}
+
+.lightbox{
+  position:fixed;inset:0;z-index:700;background:rgba(40,26,28,.82);backdrop-filter:blur(6px);
+  display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;
+  transition:opacity .35s var(--ease);padding:24px;
+}
+.lightbox.open{opacity:1;visibility:visible;}
+.lightbox-box{
+  background:var(--ivory);border-radius:var(--radius-lg);max-width:560px;width:100%;overflow:hidden;
+  transform:scale(.92);transition:transform .4s var(--ease);
+}
+.lightbox.open .lightbox-box{transform:scale(1);}
+.lightbox-art{height:320px;display:flex;align-items:center;justify-content:center;background:var(--lb-bg,var(--cream));}
+.lightbox-art svg{width:42%;}
+.lightbox-info{padding:26px 28px 30px;}
+.lightbox-close{
+  position:absolute;top:20px;right:24px;width:42px;height:42px;border-radius:50%;
+  background:var(--glass-bg-strong);border:1px solid rgba(255,255,255,.6);display:flex;align-items:center;justify-content:center;cursor:pointer;
+}
+
+/* ============================================================
+   TESTIMONIALS
+   ============================================================ */
+.testimonial-wrap{position:relative;max-width:760px;margin:0 auto;}
+.testimonial-track{display:flex;transition:transform .6s var(--ease-soft);}
+.testimonial-slide{flex:0 0 100%;padding:0 6px;}
+.testimonial-card{padding:40px 36px;border-radius:var(--radius-lg);text-align:center;}
+.stars{display:flex;justify-content:center;gap:4px;margin-bottom:20px;}
+.stars svg{width:16px;height:16px;color:var(--gold);}
+.testimonial-card p.quote{font-family:var(--font-display);font-size:1.3rem;line-height:1.5;font-style:italic;color:var(--cocoa);margin-bottom:24px;}
+.testimonial-person{display:flex;align-items:center;justify-content:center;gap:12px;}
+.avatar{
+  width:48px;height:48px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  font-family:var(--font-display);font-weight:600;color:#fff;background:linear-gradient(135deg,var(--blush-deep),var(--gold-deep));
+  border:2px solid var(--gold-light);
+}
+.testimonial-person .who{text-align:left;}
+.testimonial-person strong{display:block;font-size:.92rem;}
+.testimonial-person span{font-size:.78rem;color:var(--cocoa-soft);}
+.testimonial-dots{display:flex;justify-content:center;gap:9px;margin-top:26px;}
+.testimonial-dots button{width:9px;height:9px;border-radius:50%;background:rgba(58,42,44,.2);border:none;cursor:pointer;transition:background .3s,transform .3s;padding:0;}
+.testimonial-dots button.active{background:var(--gold-deep);transform:scale(1.25);}
+
+/* ============================================================
+   CUSTOMIZER
+   ============================================================ */
+.customizer{
+  display:grid;gap:40px;border-radius:var(--radius-xl);padding:36px 22px;
+}
+@media(min-width:768px){.customizer{padding:54px;}}
+@media(min-width:980px){.customizer{grid-template-columns:.85fr 1.15fr;align-items:center;}}
+.cust-preview{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;}
+.cust-price{text-align:center;}
+.cust-price .amount{font-family:var(--font-display);font-size:2.4rem;color:var(--gold-deep);}
+.cust-price .note{font-size:.78rem;color:var(--cocoa-soft);}
+.cust-controls .group{margin-bottom:26px;}
+.cust-controls .group-label{font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--cocoa-soft);margin-bottom:12px;display:block;font-weight:700;}
+.swatches{display:flex;flex-wrap:wrap;gap:10px;}
+.swatch{
+  padding:10px 18px;border-radius:999px;border:1.5px solid rgba(58,42,44,.15);background:var(--white);
+  font-size:.84rem;font-weight:600;cursor:pointer;transition:all .3s var(--ease);
+}
+.swatch[aria-pressed="true"]{background:var(--cocoa);color:var(--ivory);border-color:var(--cocoa);transform:translateY(-2px);}
+.swatch:hover{border-color:var(--gold-deep);}
+.cust-summary{font-size:.92rem;color:var(--cocoa-soft);margin-top:8px;margin-bottom:20px;}
+.cust-summary strong{color:var(--cocoa);}
+
+/* ============================================================
+   PROCESS
+   ============================================================ */
+.process-line-track{position:relative;}
+.process-steps{display:grid;gap:48px;grid-template-columns:1fr;position:relative;}
+@media(min-width:900px){.process-steps{grid-template-columns:repeat(4,1fr);}}
+.process-rail{
+  position:absolute;background:rgba(58,42,44,.12);z-index:0;
+  left:27px;top:0;bottom:0;width:2px;
+}
+@media(min-width:900px){.process-rail{left:0;right:0;top:27px;bottom:auto;height:2px;width:auto;}}
+.process-rail-fill{
+  position:absolute;background:linear-gradient(180deg,var(--gold),var(--blush-deep));
+  left:0;top:0;width:100%;height:0%;transform-origin:top;
+}
+@media(min-width:900px){.process-rail-fill{height:100%;width:0%;}}
+.process-step{position:relative;z-index:1;display:flex;gap:20px;align-items:flex-start;padding-left:0;}
+@media(min-width:900px){.process-step{flex-direction:column;align-items:flex-start;padding-left:0;}}
+.process-num{
+  flex-shrink:0;width:56px;height:56px;border-radius:50%;background:var(--white);
+  border:2px solid rgba(58,42,44,.12);display:flex;align-items:center;justify-content:center;
+  font-family:var(--font-display);font-size:1.2rem;color:var(--cocoa-soft);
+  transition:all .5s var(--ease);position:relative;z-index:2;
+}
+.process-step.active .process-num{
+  background:linear-gradient(135deg,var(--gold-light),var(--gold));border-color:var(--gold-deep);color:#3a2a18;
+  box-shadow:0 0 0 6px rgba(199,162,86,.18);
+}
+.process-text h3{font-size:1.18rem;margin-bottom:6px;}
+.process-text p{font-size:.9rem;color:var(--cocoa-soft);}
+
+/* ============================================================
+   FAQ
+   ============================================================ */
+.faq-list{max-width:760px;margin:0 auto;}
+.faq-item{border-bottom:1px solid rgba(58,42,44,.12);}
+.faq-q{
+  width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;
+  padding:24px 4px;background:none;border:none;cursor:pointer;text-align:left;
+  font-family:var(--font-display);font-size:1.08rem;color:var(--cocoa);
+}
+.faq-q .plus{
+  flex-shrink:0;width:30px;height:30px;border-radius:50%;border:1.5px solid var(--gold-deep);
+  display:flex;align-items:center;justify-content:center;position:relative;transition:transform .4s var(--ease);
+}
+.faq-q .plus::before,.faq-q .plus::after{content:'';position:absolute;background:var(--gold-deep);transition:transform .35s var(--ease);}
+.faq-q .plus::before{width:11px;height:1.5px;}
+.faq-q .plus::after{width:1.5px;height:11px;}
+.faq-item.open .plus::after{transform:rotate(90deg) scaleY(0);}
+.faq-item.open .plus{transform:rotate(180deg);}
+.faq-answer-wrap{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s var(--ease);overflow:hidden;}
+.faq-item.open .faq-answer-wrap{grid-template-rows:1fr;}
+.faq-answer{min-height:0;overflow:hidden;}
+.faq-answer p{padding:0 4px 26px;color:var(--cocoa-soft);font-size:.94rem;max-width:620px;}
+
+/* ============================================================
+   CONTACT
+   ============================================================ */
+.contact-grid{display:grid;gap:36px;}
+@media(min-width:980px){.contact-grid{grid-template-columns:1fr 1fr;}}
+.contact-form{padding:34px 26px;border-radius:var(--radius-xl);}
+@media(min-width:768px){.contact-form{padding:44px;}}
+.form-row{display:grid;gap:18px;grid-template-columns:1fr;margin-bottom:18px;}
+@media(min-width:560px){.form-row.two{grid-template-columns:1fr 1fr;}}
+.field label{display:block;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;color:var(--cocoa-soft);margin-bottom:8px;font-weight:700;}
+.field input,.field select,.field textarea{
+  width:100%;padding:14px 16px;border-radius:var(--radius-sm);border:1.5px solid rgba(58,42,44,.15);
+  background:rgba(255,255,255,.7);font-family:inherit;font-size:.94rem;color:var(--cocoa);
+  transition:border-color .3s,box-shadow .3s;
+}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--gold-deep);box-shadow:0 0 0 4px rgba(199,162,86,.15);outline:none;}
+.field textarea{resize:vertical;min-height:110px;}
+.form-success{display:none;text-align:center;padding:30px 0;}
+.form-success.show{display:block;}
+.form-success svg{width:54px;height:54px;color:var(--gold-deep);margin:0 auto 14px;}
+
+.contact-side{display:flex;flex-direction:column;gap:22px;}
+.info-card{padding:26px;border-radius:var(--radius-lg);display:flex;gap:16px;align-items:flex-start;}
+.info-card svg{width:24px;height:24px;color:var(--gold-deep);flex-shrink:0;margin-top:2px;}
+.info-card h4{font-size:1rem;margin-bottom:4px;}
+.info-card p{font-size:.88rem;color:var(--cocoa-soft);}
+.map-wrap{border-radius:var(--radius-lg);overflow:hidden;border:1px solid rgba(58,42,44,.1);height:230px;}
+.map-wrap iframe{width:100%;height:100%;border:0;filter:saturate(.85) sepia(.06);}
+.social-row{display:flex;gap:12px;}
+.social-row a{
+  width:42px;height:42px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  background:var(--white);border:1px solid rgba(58,42,44,.12);transition:all .3s var(--ease);
+}
+.social-row a:hover{background:var(--cocoa);border-color:var(--cocoa);color:var(--ivory);transform:translateY(-3px);}
+.social-row a svg{width:18px;height:18px;}
+
+/* ---------- whatsapp float ---------- */
+.wa-float{
+  position:fixed;right:22px;bottom:90px;z-index:400;width:58px;height:58px;border-radius:50%;
+  background:#3a8a55;color:#fff;display:flex;align-items:center;justify-content:center;
+  box-shadow:0 12px 28px -8px rgba(58,138,85,.55);transition:transform .35s var(--ease);
+}
+.wa-float:hover{transform:scale(1.08);}
+.wa-float svg{width:27px;height:27px;}
+@media(min-width:768px){.wa-float{bottom:30px;}}
+
+/* ---------- mobile sticky order ---------- */
+.mobile-order-bar{
+  position:fixed;left:0;right:0;bottom:0;z-index:399;display:flex;align-items:center;justify-content:space-between;
+  padding:13px 18px;background:rgba(251,245,236,.92);backdrop-filter:blur(14px);
+  border-top:1px solid rgba(58,42,44,.1);box-shadow:0 -10px 30px -16px rgba(58,42,44,.2);
+}
+@media(min-width:768px){.mobile-order-bar{display:none;}}
+.mobile-order-bar .from{font-size:.78rem;color:var(--cocoa-soft);}
+.mobile-order-bar .from strong{display:block;font-family:var(--font-display);font-size:1.1rem;color:var(--cocoa);}
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+footer{background:var(--cocoa);color:var(--ivory);padding:70px 0 26px;}
+.footer-grid{display:grid;gap:42px;grid-template-columns:1fr;margin-bottom:50px;}
+@media(min-width:768px){.footer-grid{grid-template-columns:1.3fr .8fr .8fr 1.1fr;}}
+.footer-logo{display:flex;align-items:center;gap:10px;font-family:var(--font-display);font-size:1.4rem;margin-bottom:14px;color:var(--ivory);}
+.footer-grid p{color:rgba(251,245,236,.65);font-size:.9rem;max-width:280px;}
+.footer-col h4{color:var(--ivory);font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;margin-bottom:18px;font-family:var(--font-body);font-weight:700;}
+.footer-col ul li{margin-bottom:11px;}
+.footer-col a{color:rgba(251,245,236,.75);font-size:.92rem;transition:color .3s;}
+.footer-col a:hover{color:var(--gold-light);}
+.newsletter-form{display:flex;gap:8px;margin-top:14px;}
+.newsletter-form input{
+  flex:1;padding:12px 14px;border-radius:999px;border:1px solid rgba(251,245,236,.25);
+  background:rgba(251,245,236,.08);color:var(--ivory);font-family:inherit;font-size:.86rem;
+}
+.newsletter-form input::placeholder{color:rgba(251,245,236,.5);}
+.newsletter-form button{
+  width:42px;height:42px;border-radius:50%;background:var(--gold);border:none;display:flex;align-items:center;justify-content:center;cursor:pointer;flex-shrink:0;
+}
+.newsletter-form button svg{width:16px;height:16px;color:#3a2a18;}
+.newsletter-note{font-size:.76rem;color:rgba(251,245,236,.45);margin-top:10px;}
+.footer-bottom{border-top:1px solid rgba(251,245,236,.14);padding-top:24px;display:flex;flex-direction:column-reverse;gap:16px;align-items:center;text-align:center;}
+@media(min-width:768px){.footer-bottom{flex-direction:row;justify-content:space-between;text-align:left;}}
+.footer-bottom .social-row a{background:rgba(251,245,236,.08);border-color:rgba(251,245,236,.18);color:var(--ivory);}
+.footer-bottom p{font-size:.8rem;color:rgba(251,245,236,.55);}
+
+/* ============================================================
+   LOADER
+   ============================================================ */
+.loader{
+  position:fixed;inset:0;z-index:9999;background:var(--ivory);display:flex;flex-direction:column;
+  align-items:center;justify-content:center;gap:22px;transition:opacity .7s var(--ease),visibility .7s;
+}
+body.loaded .loader{opacity:0;visibility:hidden;pointer-events:none;}
+.loader-cake{width:90px;}
+.loader-pct{font-family:var(--font-display);font-size:1rem;color:var(--cocoa-soft);letter-spacing:.05em;}
+.loader-word{font-family:var(--font-display);font-size:1.3rem;letter-spacing:.04em;color:var(--cocoa);}
+.loader-bar{width:160px;height:2px;background:rgba(58,42,44,.12);border-radius:2px;overflow:hidden;}
+.loader-bar-fill{height:100%;width:0%;background:linear-gradient(90deg,var(--blush-deep),var(--gold));}
+
+/* ---------- reduced motion ---------- */
+@media (prefers-reduced-motion:reduce){
+  *{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important;scroll-behavior:auto !important;}
+  .marquee-track{animation:none;}
+}
+
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;}
+</style>
+</head>
+<body class="lock">
+
+<a href="#main" class="skip-link">Skip to content</a>
+
+<!-- shared SVG symbols -->
+<svg style="display:none" aria-hidden="true">
+  <symbol id="drip" viewBox="0 0 240 24" preserveAspectRatio="none">
+    <path d="M0,0 L240,0 L240,6 C230,6 226,22 216,22 C206,22 203,8 193,8 C183,8 180,20 170,20 C160,20 158,5 148,5 C138,5 136,18 126,18 C116,18 113,9 103,9 C93,9 91,21 81,21 C71,21 69,4 59,4 C49,4 47,19 37,19 C27,19 25,7 15,7 C8,7 4,3 0,6 Z" fill="currentColor"/>
+  </symbol>
+  <symbol id="deco-flower" viewBox="0 0 40 40">
+    <g fill="currentColor">
+      <circle cx="20" cy="11" r="7"/><circle cx="29" cy="20" r="7"/><circle cx="20" cy="29" r="7"/><circle cx="11" cy="20" r="7"/>
+      <circle cx="20" cy="20" r="6" fill="#EBDBAC"/>
+    </g>
+  </symbol>
+  <symbol id="deco-goldleaf" viewBox="0 0 30 46">
+    <path d="M15,0 C26,10 28,28 15,46 C2,28 4,10 15,0 Z" fill="currentColor"/>
+    <path d="M15,4 L15,42" stroke="#fff" stroke-width="1" opacity=".4"/>
+  </symbol>
+  <symbol id="deco-macaron" viewBox="0 0 40 40">
+    <ellipse cx="20" cy="13" rx="16" ry="9" fill="currentColor"/>
+    <rect x="6" y="18" width="28" height="5" fill="#fff" opacity=".7"/>
+    <ellipse cx="20" cy="27" rx="16" ry="9" fill="currentColor"/>
+  </symbol>
+  <symbol id="deco-berries" viewBox="0 0 40 40">
+    <circle cx="12" cy="22" r="9" fill="currentColor"/><circle cx="26" cy="24" r="9" fill="currentColor"/><circle cx="19" cy="12" r="9" fill="currentColor"/>
+  </symbol>
+  <symbol id="ic-leaf" viewBox="0 0 24 24"><path d="M4 20c8 0 16-6 16-16-8 0-16 6-16 16Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  <symbol id="ic-design" viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5 9-5Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M3 13l9 5 9-5" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+  <symbol id="ic-delivery" viewBox="0 0 24 24"><path d="M3 7h11v9H3z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M14 11h4l3 3v2h-7z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="7" cy="18" r="1.6" fill="currentColor"/><circle cx="17.5" cy="18" r="1.6" fill="currentColor"/></symbol>
+  <symbol id="ic-heart" viewBox="0 0 24 24"><path d="M12 20s-8-5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 9c0 6-8 11-8 11Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  <symbol id="ic-star" viewBox="0 0 24 24"><path d="M12 2l3 6.5 7 .9-5 5 1.3 7-6.3-3.6-6.3 3.6 1.3-7-5-5 7-.9z" fill="currentColor"/></symbol>
+  <symbol id="ic-pin" viewBox="0 0 24 24"><path d="M12 22s7-7.4 7-12.5A7 7 0 0 0 5 9.5C5 14.6 12 22 12 22Z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="9.5" r="2.4" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+  <symbol id="ic-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 7v5l4 2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+  <symbol id="ic-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M4 6.5l8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+  <symbol id="ic-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 12.5l3 3 5-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="ic-send" viewBox="0 0 24 24"><path d="M3 11l18-8-8 18-2.5-7.5L3 11Z" fill="currentColor"/></symbol>
+  <symbol id="ic-insta" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor"/></symbol>
+  <symbol id="ic-fb" viewBox="0 0 24 24"><path d="M14 21v-7h3l.5-3.5H14V8c0-1 .3-1.7 1.8-1.7H17.5V3.2C17 3.1 15.8 3 14.5 3 11.6 3 9.8 4.7 9.8 7.6v2.9H7V14h2.8v7Z" fill="currentColor"/></symbol>
+  <symbol id="ic-pinterest" viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-3.3 17.4c-.1-.8-.2-2 0-2.9l1.2-5s-.3-.6-.3-1.5c0-1.4.8-2.4 1.8-2.4.9 0 1.3.6 1.3 1.4 0 .9-.6 2.1-.8 3.3-.2.9.5 1.7 1.5 1.7 1.8 0 3-2.3 3-5 0-2.1-1.5-3.7-4.1-3.7-3 0-4.8 2.2-4.8 4.6 0 .9.3 1.6.7 2-.1.3-.3.9-.3 1.1-.1.3-.3.4-.6.3-1.2-.5-1.8-1.9-1.8-3.4 0-2.5 2.1-5.5 6.2-5.5 3.3 0 5.5 2.4 5.5 5 0 3.4-1.9 6-4.6 6-.9 0-1.8-.5-2.1-1.1l-.6 2.4c-.2.7-.7 1.6-1.1 2.1A9 9 0 1 0 12 3Z" fill="currentColor"/></symbol>
+  <symbol id="ic-wa" viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.7 13.7L3 21l4.4-1.3A9 9 0 1 0 12 3Z" fill="none" stroke="currentColor" stroke-width="0"/><path d="M17 14.2c-.3.8-1.5 1.5-2.4 1.6-.6.1-1.4.2-3.9-.9-3.3-1.4-5.3-4.8-5.5-5-.2-.3-1.3-1.8-1.3-3.4 0-1.6.8-2.4 1.1-2.7.3-.3.6-.4.9-.4h.6c.2 0 .5 0 .7.6.3.7.9 2.1 1 2.3.1.2.1.4 0 .6-.2.4-.4.6-.7.9-.3.3-.5.5-.2 1 .3.6 1.1 1.7 2.2 2.6 1.4 1.2 2.5 1.6 2.9 1.8.3.1.5.1.7-.1.3-.3.7-1 .9-1.3.2-.3.4-.3.7-.2.3.1 1.7.8 2 1 .3.1.5.2.5.4.1.2.1.7-.2 1.2Z" fill="currentColor"/></symbol>
+</svg>
+
+<!-- loader -->
+<div class="loader" id="loader" aria-hidden="true">
+  <svg class="loader-cake" viewBox="0 0 240 160">
+    <ellipse cx="120" cy="148" rx="80" ry="10" fill="rgba(58,42,44,.15)"/>
+    <g id="loaderTiers">
+      <rect x="50" y="100" width="140" height="40" rx="10" fill="#EFC4CB" opacity="0" />
+      <rect x="74" y="65" width="92" height="40" rx="9" fill="#EBDBAC" opacity="0" />
+      <rect x="96" y="35" width="48" height="35" rx="8" fill="#C7A256" opacity="0" />
+    </g>
+  </svg>
+  <p class="loader-word">Velvet Crumbs</p>
+  <div class="loader-bar"><div class="loader-bar-fill" id="loaderFill"></div></div>
+  <p class="loader-pct" id="loaderPct">0%</p>
+</div>
+
+<div class="scroll-progress" id="scrollProgress"></div>
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+<div class="particles" id="particles" aria-hidden="true"></div>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <a href="#main" class="logo">
+    <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#F1E6D5" stroke="#C7A256" stroke-width="1"/><path d="M12 25c4 5 12 5 16 0v-9c-4-3-12-3-16 0Z" fill="#EFC4CB"/><path d="M12 16c4-3 12-3 16 0" stroke="#C7A256" stroke-width="1.4" fill="none"/></svg>
+    Velvet Crumbs
+  </a>
+  <nav class="nav-links" aria-label="Primary">
+    <a href="#collection">Collection</a>
+    <a href="#bestsellers">Best Sellers</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#customizer">Customize</a>
+    <a href="#process">Process</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="nav-right">
+    <a href="#contact" class="btn btn-primary btn-sm nav-cta magnetic">Order Now</a>
+    <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#collection">Collection</a>
+  <a href="#bestsellers">Best Sellers</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#customizer">Customize</a>
+  <a href="#process">Process</a>
+  <a href="#faq">FAQ</a>
+  <a href="#contact">Contact</a>
+</div>
+
+<main id="main">
+
+<!-- ============= HERO ============= -->
+<section class="hero" id="hero">
+  <div class="hero-bg-blob b1" data-parallax="0.04"></div>
+  <div class="hero-bg-blob b2" data-parallax="0.06"></div>
+
+  <svg class="float-deco fd1" data-depth="0.6" viewBox="0 0 40 40" aria-hidden="true"><use href="#deco-flower"/></svg>
+  <svg class="float-deco fd2 pink" data-depth="0.9" viewBox="0 0 40 40" aria-hidden="true"><use href="#deco-macaron"/></svg>
+  <svg class="float-deco fd3" data-depth="0.5" viewBox="0 0 30 46" aria-hidden="true"><use href="#deco-goldleaf"/></svg>
+  <svg class="float-deco fd4 pink" data-depth="1.1" viewBox="0 0 40 40" aria-hidden="true"><use href="#deco-flower"/></svg>
+  <svg class="float-deco fd5" data-depth="0.7" viewBox="0 0 40 40" aria-hidden="true"><use href="#deco-macaron"/></svg>
+
+  <div class="container hero-inner">
+    <div class="hero-copy reveal visible">
+      <p class="eyebrow">Handcrafted Pâtisserie · Mumbai</p>
+      <h1>Crafted for Life's <em>Sweetest</em> Moments</h1>
+      <p class="lead">Luxury handcrafted cakes for weddings, birthdays, and celebrations — designed by hand, baked fresh, delivered with care.</p>
+      <div class="hero-ctas">
+        <a href="#contact" class="btn btn-primary magnetic">Order Your Cake</a>
+        <a href="#collection" class="btn btn-ghost magnetic">View Collection</a>
+      </div>
+      <div class="hero-trust">
+        <div><strong>1000+</strong><span>Happy Clients</span></div>
+        <div><strong>12 yrs</strong><span>Of Craft</span></div>
+        <div><strong>4.9★</strong><span>Average Rating</span></div>
+      </div>
+    </div>
+
+    <div class="cake-scene-wrap" id="cakeSceneWrap">
+      <div class="cake-scene" id="cakeScene">
+        <div class="cake style-drip" id="heroCake" style="--frost-top:#FFF7E8;--frost-side:#FBEFD8;--frost-shadow:#E9D3AE;--drip:#D8B978;">
+          <div class="topper">
+            <svg class="deco deco-flower active" viewBox="0 0 40 40"><use href="#deco-flower"/></svg>
+            <svg class="deco deco-goldleaf active" viewBox="0 0 30 46"><use href="#deco-goldleaf"/></svg>
+          </div>
+          <div class="tier tier-3">
+            <div class="tier-top"></div>
+            <div class="tier-body"></div>
+            <svg class="tier-drip"><use href="#drip"/></svg>
+          </div>
+          <div class="tier tier-2">
+            <div class="tier-top"></div>
+            <div class="tier-body"></div>
+            <svg class="tier-drip"><use href="#drip"/></svg>
+          </div>
+          <div class="tier tier-1">
+            <div class="tier-top"></div>
+            <div class="tier-body"></div>
+            <svg class="tier-drip"><use href="#drip"/></svg>
+          </div>
+        </div>
+        <div class="cake-shadow"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-cue"><span>Scroll</span><span class="line"></span></div>
+</section>
+
+<!-- ============= SIGNATURE COLLECTION ============= -->
+<section id="collection">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">Signature Collection</p>
+      <h2 class="section-title">Five ways we say<br>"celebrate."</h2>
+      <p class="section-sub">Every order begins here — pick a starting point, then we tailor every layer to you.</p>
+    </div>
+    <div class="collection-grid reveal-stagger">
+      <article class="collection-card reveal" style="--i:0;--card-bg:linear-gradient(160deg,#caa56a,#7a5c3a);" tabindex="0">
+        <div class="glow"></div>
+        <div class="collection-card-content">
+          <span class="num">01 — Weddings</span>
+          <h3>Wedding Cakes</h3>
+          <p>Tiered artistry for your forever day.</p>
+          <span class="arrow">→</span>
+        </div>
+      </article>
+      <article class="collection-card reveal" style="--i:1;--card-bg:linear-gradient(160deg,#e8a9bb,#a25770);" tabindex="0">
+        <div class="glow"></div>
+        <div class="collection-card-content">
+          <span class="num">02 — Birthdays</span>
+          <h3>Birthday Cakes</h3>
+          <p>Playful indulgence, beautifully dressed.</p>
+          <span class="arrow">→</span>
+        </div>
+      </article>
+      <article class="collection-card reveal" style="--i:2;--card-bg:linear-gradient(160deg,#8a6f6f,#3a2a2c);" tabindex="0">
+        <div class="glow"></div>
+        <div class="collection-card-content">
+          <span class="num">03 — Bespoke</span>
+          <h3>Custom Cakes</h3>
+          <p>Your story, rendered in sugar and cream.</p>
+          <span class="arrow">→</span>
+        </div>
+      </article>
+      <article class="collection-card reveal" style="--i:3;--card-bg:linear-gradient(160deg,#d9c79a,#9c7a4a);" tabindex="0">
+        <div class="glow"></div>
+        <div class="collection-card-content">
+          <span class="num">04 — Petite</span>
+          <h3>Cupcakes</h3>
+          <p>Petite luxury, one bite at a time.</p>
+          <span class="arrow">→</span>
+        </div>
+      </article>
+      <article class="collection-card reveal" style="--i:4;--card-bg:linear-gradient(160deg,#c9959f,#6f3a44);" tabindex="0">
+        <div class="glow"></div>
+        <div class="collection-card-content">
+          <span class="num">05 — Gifting</span>
+          <h3>Dessert Boxes</h3>
+          <p>A curated assortment, gift-wrapped in gold.</p>
+          <span class="arrow">→</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============= BEST SELLERS ============= -->
+<section id="bestsellers" style="background:var(--ivory-deep);">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">Best Sellers</p>
+      <h2 class="section-title">Most requested,<br>for good reason.</h2>
+      <p class="section-sub">The flavors our clients keep coming back for — and recommend to everyone they know.</p>
+    </div>
+    <div class="bestseller-grid reveal-stagger" id="bestsellerGrid"><!-- injected by JS --></div>
+  </div>
+</section>
+
+<!-- ============= WHY CHOOSE US ============= -->
+<section id="why">
+  <div class="container">
+    <div class="section-head center reveal">
+      <p class="eyebrow">Why Velvet Crumbs</p>
+      <h2 class="section-title">Built on craft,<br>trusted by hundreds.</h2>
+    </div>
+    <div class="why-grid reveal-stagger">
+      <div class="why-card glass reveal" style="--i:0;">
+        <div class="why-icon"><svg viewBox="0 0 24 24"><use href="#ic-leaf"/></svg></div>
+        <span class="count" data-count="100" data-suffix="%">0%</span>
+        <span class="label">Fresh, locally sourced ingredients in every order</span>
+      </div>
+      <div class="why-card glass reveal" style="--i:1;">
+        <div class="why-icon"><svg viewBox="0 0 24 24"><use href="#ic-design"/></svg></div>
+        <span class="count" data-count="500" data-suffix="+">0+</span>
+        <span class="label">Bespoke designs brought to life each year</span>
+      </div>
+      <div class="why-card glass reveal" style="--i:2;">
+        <div class="why-icon"><svg viewBox="0 0 24 24"><use href="#ic-delivery"/></svg></div>
+        <span class="count" data-count="4" data-suffix="hr">0hr</span>
+        <span class="label">Same-day delivery available across the city</span>
+      </div>
+      <div class="why-card glass reveal" style="--i:3;">
+        <div class="why-icon"><svg viewBox="0 0 24 24"><use href="#ic-heart"/></svg></div>
+        <span class="count" data-count="1000" data-suffix="+">0+</span>
+        <span class="label">Happy customers celebrating life's moments</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============= GALLERY ============= -->
+<section id="gallery" style="background:var(--ivory-deep);overflow:hidden;">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">Gallery</p>
+      <h2 class="section-title">A closer look<br>at the craft.</h2>
+      <p class="section-sub">A running study of tiers, textures and finishes from the atelier floor.</p>
+    </div>
+  </div>
+
+  <div class="marquee">
+    <div class="marquee-track" id="marqueeTrack"><!-- injected --></div>
+  </div>
+
+  <div class="container">
+    <div class="masonry reveal" id="masonryGrid"><!-- injected --></div>
+  </div>
+</section>
+
+<!-- ============= TESTIMONIALS ============= -->
+<section id="testimonials">
+  <div class="container">
+    <div class="section-head center reveal">
+      <p class="eyebrow">Testimonials</p>
+      <h2 class="section-title">Words from our<br>celebrations.</h2>
+    </div>
+    <div class="testimonial-wrap reveal">
+      <div class="testimonial-track" id="testimonialTrack"><!-- injected --></div>
+      <div class="testimonial-dots" id="testimonialDots"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============= CUSTOMIZER ============= -->
+<section id="customizer" style="background:var(--ivory-deep);">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">Cake Customizer</p>
+      <h2 class="section-title">Design it your way,<br>watch it come alive.</h2>
+      <p class="section-sub">Pick a flavor, size, frosting and finishing touch — your live preview updates instantly.</p>
+    </div>
+
+    <div class="customizer glass reveal">
+      <div class="cust-preview">
+        <div class="cake-scene-wrap" style="min-height:300px;perspective:1200px;">
+          <div class="cake-scene" style="transform:scale(.92);">
+            <div class="cake" id="custCake" style="--frost-top:#FFF7E8;--frost-side:#FBEFD8;--frost-shadow:#E9D3AE;--drip:#D8B978;">
+              <div class="topper" id="custTopper">
+                <svg class="deco deco-flower" viewBox="0 0 40 40"><use href="#deco-flower"/></svg>
+                <svg class="deco deco-goldleaf" viewBox="0 0 30 46"><use href="#deco-goldleaf"/></svg>
+                <svg class="deco deco-macaron" viewBox="0 0 40 40"><use href="#deco-macaron"/></svg>
+                <svg class="deco deco-berries" viewBox="0 0 40 40"><use href="#deco-berries"/></svg>
+              </div>
+              <div class="tier tier-3"><div class="tier-top"></div><div class="tier-body"></div><svg class="tier-drip"><use href="#drip"/></svg></div>
+              <div class="tier tier-2"><div class="tier-top"></div><div class="tier-body"></div><svg class="tier-drip"><use href="#drip"/></svg></div>
+              <div class="tier tier-1"><div class="tier-top"></div><div class="tier-body"></div><svg class="tier-drip"><use href="#drip"/></svg></div>
+            </div>
+            <div class="cake-shadow"></div>
+          </div>
+        </div>
+        <div class="cust-price">
+          <span class="amount">₹<span id="custAmount">2400</span></span>
+          <p class="note">Estimated starting price</p>
+        </div>
+      </div>
+
+      <div class="cust-controls">
+        <div class="group">
+          <span class="group-label">Flavor</span>
+          <div class="swatches" data-group="flavor">
+            <button class="swatch" data-value="vanilla" aria-pressed="true">Vanilla Bean</button>
+            <button class="swatch" data-value="chocolate" aria-pressed="false">Belgian Chocolate</button>
+            <button class="swatch" data-value="redvelvet" aria-pressed="false">Red Velvet</button>
+            <button class="swatch" data-value="pistachio" aria-pressed="false">Pistachio Rose</button>
+            <button class="swatch" data-value="caramel" aria-pressed="false">Salted Caramel</button>
+          </div>
+        </div>
+        <div class="group">
+          <span class="group-label">Size</span>
+          <div class="swatches" data-group="size">
+            <button class="swatch" data-value="6" aria-pressed="false">6" · Serves 8</button>
+            <button class="swatch" data-value="8" aria-pressed="true">8" · Serves 16</button>
+            <button class="swatch" data-value="10" aria-pressed="false">10" · Serves 30</button>
+          </div>
+        </div>
+        <div class="group">
+          <span class="group-label">Frosting</span>
+          <div class="swatches" data-group="frosting">
+            <button class="swatch" data-value="smooth" aria-pressed="false">Smooth Buttercream</button>
+            <button class="swatch" data-value="drip" aria-pressed="true">Drip Ganache</button>
+            <button class="swatch" data-value="ruffle" aria-pressed="false">Ruffled Petals</button>
+          </div>
+        </div>
+        <div class="group">
+          <span class="group-label">Decorations <span style="text-transform:none;letter-spacing:0;">(select any)</span></span>
+          <div class="swatches" data-group="deco" data-multi="true">
+            <button class="swatch" data-value="flower" aria-pressed="true">Fresh Florals</button>
+            <button class="swatch" data-value="goldleaf" aria-pressed="true">Gold Leaf</button>
+            <button class="swatch" data-value="macaron" aria-pressed="false">Macaron Crown</button>
+            <button class="swatch" data-value="berries" aria-pressed="false">Sugared Berries</button>
+          </div>
+        </div>
+        <p class="cust-summary" id="custSummary">Your cake: <strong>8" Vanilla Bean</strong>, drip ganache, fresh florals &amp; gold leaf.</p>
+        <a href="#contact" class="btn btn-primary magnetic">Request This Cake</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============= PROCESS ============= -->
+<section id="process">
+  <div class="container">
+    <div class="section-head center reveal">
+      <p class="eyebrow">Our Process</p>
+      <h2 class="section-title">From sketch<br>to celebration.</h2>
+    </div>
+    <div class="process-line-track" id="processTrack">
+      <div class="process-steps">
+        <div class="process-rail"><div class="process-rail-fill" id="processFill"></div></div>
+        <div class="process-step reveal" data-step="0">
+          <div class="process-num">1</div>
+          <div class="process-text"><h3>Choose Design</h3><p>Share your vision or pick from our signature collection.</p></div>
+        </div>
+        <div class="process-step reveal" data-step="1">
+          <div class="process-num">2</div>
+          <div class="process-text"><h3>Bake Fresh</h3><p>Each tier is baked the morning of your event, never frozen.</p></div>
+        </div>
+        <div class="process-step reveal" data-step="2">
+          <div class="process-num">3</div>
+          <div class="process-text"><h3>Decorate</h3><p>Our pâtissiers hand-finish every detail, down to the last petal.</p></div>
+        </div>
+        <div class="process-step reveal" data-step="3">
+          <div class="process-num">4</div>
+          <div class="process-text"><h3>Deliver</h3><p>White-glove delivery and on-site setup, right on time.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============= FAQ ============= -->
+<section id="faq" style="background:var(--ivory-deep);">
+  <div class="container">
+    <div class="section-head center reveal">
+      <p class="eyebrow">FAQ</p>
+      <h2 class="section-title">Good to know<br>before you order.</h2>
+    </div>
+    <div class="faq-list reveal" id="faqList"><!-- injected --></div>
+  </div>
+</section>
+
+<!-- ============= CONTACT ============= -->
+<section id="contact">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">Get In Touch</p>
+      <h2 class="section-title">Let's design<br>your next cake.</h2>
+      <p class="section-sub">Tell us about your celebration and we'll respond within one business day.</p>
+    </div>
+
+    <div class="contact-grid">
+      <form class="contact-form glass reveal" id="contactForm" novalidate>
+        <div id="formFields">
+          <div class="form-row two">
+            <div class="field">
+              <label for="cf-name">Full Name</label>
+              <input type="text" id="cf-name" name="name" required placeholder="Your name">
+            </div>
+            <div class="field">
+              <label for="cf-contact">Email or Phone</label>
+              <input type="text" id="cf-contact" name="contact" required placeholder="you@email.com">
+            </div>
+          </div>
+          <div class="form-row two">
+            <div class="field">
+              <label for="cf-date">Event Date</label>
+              <input type="date" id="cf-date" name="date">
+            </div>
+            <div class="field">
+              <label for="cf-type">Event Type</label>
+              <select id="cf-type" name="type">
+                <option>Wedding</option>
+                <option>Birthday</option>
+                <option>Anniversary</option>
+                <option>Corporate Event</option>
+                <option>Other Celebration</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label for="cf-message">Tell us about your cake</label>
+              <textarea id="cf-message" name="message" placeholder="Flavors, guest count, design ideas, inspiration links..."></textarea>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary magnetic" style="width:100%;">Send Inquiry</button>
+        </div>
+        <div class="form-success" id="formSuccess">
+          <svg viewBox="0 0 24 24"><use href="#ic-check"/></svg>
+          <h3>Thank you — received!</h3>
+          <p style="color:var(--cocoa-soft);margin-top:6px;">We'll be in touch within one business day to start designing.</p>
+        </div>
+      </form>
+
+      <div class="contact-side">
+        <div class="info-card glass reveal">
+          <svg viewBox="0 0 24 24"><use href="#ic-pin"/></svg>
+          <div><h4>Atelier Address</h4><p>14 Linking Road, Bandra West, Mumbai 400050</p></div>
+        </div>
+        <div class="info-card glass reveal">
+          <svg viewBox="0 0 24 24"><use href="#ic-clock"/></svg>
+          <div><h4>Opening Hours</h4><p>Tue – Sun, 10:00 AM – 8:00 PM · Closed Mondays</p></div>
+        </div>
+        <div class="info-card glass reveal">
+          <svg viewBox="0 0 24 24"><use href="#ic-mail"/></svg>
+          <div><h4>Reach Us</h4><p>hello@velvetcrumbs.studio · +91 98765 43210</p></div>
+        </div>
+        <div class="map-wrap reveal">
+          <iframe title="Velvet Crumbs studio location map" loading="lazy"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=72.815%2C19.045%2C72.845%2C19.075&amp;layer=mapnik&amp;marker=19.060%2C72.830"></iframe>
+        </div>
+        <div class="social-row reveal">
+          <a href="https://instagram.com/velvetcrumbs.studio" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><use href="#ic-insta"/></svg></a>
+          <a href="https://facebook.com" aria-label="Facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><use href="#ic-fb"/></svg></a>
+          <a href="https://pinterest.com" aria-label="Pinterest" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><use href="#ic-pinterest"/></svg></a>
+          <a href="https://wa.me/919876543210" aria-label="WhatsApp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><use href="#ic-wa"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<a href="https://wa.me/919876543210" class="wa-float magnetic" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24"><use href="#ic-wa"/></svg>
+</a>
+
+<div class="mobile-order-bar">
+  <div class="from">Starting from<strong>₹1,800</strong></div>
+  <a href="#contact" class="btn btn-primary btn-sm magnetic">Order Now</a>
+</div>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">
+          <svg viewBox="0 0 40 40" width="30" height="30" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="rgba(251,245,236,.1)" stroke="#C7A256" stroke-width="1"/><path d="M12 25c4 5 12 5 16 0v-9c-4-3-12-3-16 0Z" fill="#EFC4CB"/></svg>
+          Velvet Crumbs
+        </div>
+        <p>A Mumbai atelier for handcrafted, made-to-order cakes — designed around your story, baked the morning of your celebration.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#collection">Collection</a></li>
+          <li><a href="#bestsellers">Best Sellers</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#customizer">Customize</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Studio</h4>
+        <ul>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#hero">Back to Top</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Sweet Updates</h4>
+        <form class="newsletter-form" id="newsletterForm">
+          <label for="nl-email" class="visually-hidden">Email address</label>
+          <input type="email" id="nl-email" placeholder="Your email" required>
+          <button type="submit" aria-label="Subscribe"><svg viewBox="0 0 24 24"><use href="#ic-send"/></svg></button>
+        </form>
+        <p class="newsletter-note" id="newsletterNote">New collections and seasonal offers — no spam, ever.</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> Velvet Crumbs. All rights reserved. Handcrafted in Mumbai.</p>
+      <div class="social-row">
+        <a href="https://instagram.com/velvetcrumbs.studio" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><use href="#ic-insta"/></svg></a>
+        <a href="https://facebook.com" aria-label="Facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><use href="#ic-fb"/></svg></a>
+        <a href="https://pinterest.com" aria-label="Pinterest" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><use href="#ic-pinterest"/></svg></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Gallery preview">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Close preview">
+    <svg width="18" height="18" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19" stroke="#3A2A2C" stroke-width="2" stroke-linecap="round"/></svg>
+  </button>
+  <div class="lightbox-box">
+    <div class="lightbox-art" id="lightboxArt"></div>
+    <div class="lightbox-info">
+      <h3 id="lightboxTitle">Title</h3>
+      <p id="lightboxDesc" style="color:var(--cocoa-soft);margin-top:6px;font-size:.92rem;"></p>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+"use strict";
+var reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+var isTouch = window.matchMedia('(pointer: coarse)').matches;
+
+/* ---------------- LOADER ---------------- */
+function initLoader(){
+  var pct = document.getElementById('loaderPct');
+  var fill = document.getElementById('loaderFill');
+  var tiers = document.querySelectorAll('#loaderTiers rect');
+  tiers.forEach(function(t,i){
+    t.style.transition = 'opacity .4s ease';
+    setTimeout(function(){ t.style.opacity = 1; }, 200 + i*260);
+  });
+  var n = 0;
+  var duration = reducedMotion ? 200 : 1700;
+  var start = performance.now();
+  function tick(now){
+    var p = Math.min(1, (now-start)/duration);
+    n = Math.round(p*100);
+    pct.textContent = n + '%';
+    fill.style.width = n + '%';
+    if(p < 1){ requestAnimationFrame(tick); }
+    else{
+      setTimeout(function(){
+        document.body.classList.add('loaded');
+        document.body.classList.remove('lock');
+      }, 250);
+    }
+  }
+  requestAnimationFrame(tick);
+}
+
+/* ---------------- CURSOR ---------------- */
+function initCursor(){
+  if(isTouch) return;
+  var dot = document.getElementById('cursorDot');
+  var ring = document.getElementById('cursorRing');
+  var mx=0,my=0,rx=0,ry=0;
+  window.addEventListener('mousemove', function(e){
+    mx = e.clientX; my = e.clientY;
+    dot.style.transform = 'translate('+mx+'px,'+my+'px) translate(-50%,-50%)';
+  });
+  function loop(){
+    rx += (mx-rx)*0.18; ry += (my-ry)*0.18;
+    ring.style.transform = 'translate('+rx+'px,'+ry+'px) translate(-50%,-50%)';
+    requestAnimationFrame(loop);
+  }
+  loop();
+  var hoverables = document.querySelectorAll('a,button,.collection-card,.product-card,.masonry-item,.swatch,input,textarea,select,.faq-q');
+  hoverables.forEach(function(el){
+    el.addEventListener('mouseenter', function(){ ring.classList.add('grow'); });
+    el.addEventListener('mouseleave', function(){ ring.classList.remove('grow'); });
+  });
+}
+
+/* ---------------- SCROLL PROGRESS + NAV ---------------- */
+function initScrollFx(){
+  var bar = document.getElementById('scrollProgress');
+  var nav = document.getElementById('nav');
+  function onScroll(){
+    var h = document.documentElement.scrollHeight - window.innerHeight;
+    var p = h>0 ? (window.scrollY/h)*100 : 0;
+    bar.style.width = p+'%';
+    if(window.scrollY > 40) nav.classList.add('scrolled');
+    else nav.classList.remove('scrolled');
+  }
+  document.addEventListener('scroll', function(){ requestAnimationFrame(onScroll); }, {passive:true});
+  onScroll();
+}
+
+/* ---------------- MOBILE MENU ---------------- */
+function initMobileMenu(){
+  var btn = document.getElementById('hamburger');
+  var menu = document.getElementById('mobileMenu');
+  btn.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    btn.classList.toggle('open', open);
+    btn.setAttribute('aria-expanded', open);
+    document.body.style.overflow = open ? 'hidden' : '';
+  });
+  menu.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      menu.classList.remove('open'); btn.classList.remove('open');
+      btn.setAttribute('aria-expanded','false');
+      document.body.style.overflow = '';
+    });
+  });
+}
+
+/* ---------------- PARTICLES ---------------- */
+function initParticles(){
+  if(reducedMotion) return;
+  var wrap = document.getElementById('particles');
+  var n = window.innerWidth < 768 ? 14 : 26;
+  for(var i=0;i<n;i++){
+    var p = document.createElement('div');
+    p.className = 'particle';
+    var size = 3 + Math.random()*5;
+    p.style.width = size+'px'; p.style.height = size+'px';
+    p.style.left = Math.random()*100+'vw';
+    p.style.top = (60+Math.random()*40)+'vh';
+    p.style.animationDuration = (12+Math.random()*10)+'s';
+    p.style.animationDelay = (Math.random()*14)+'s';
+    wrap.appendChild(p);
+  }
+}
+
+/* ---------------- REVEAL ---------------- */
+function initReveal(){
+  var els = document.querySelectorAll('.reveal');
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){ en.target.classList.add('visible'); io.unobserve(en.target); }
+    });
+  },{threshold:.12, rootMargin:'0px 0px -40px 0px'});
+  els.forEach(function(el){ io.observe(el); });
+}
+
+/* ---------------- HERO PARALLAX ---------------- */
+function initHeroParallax(){
+  var hero = document.getElementById('hero');
+  var cake = document.getElementById('heroCake');
+  if(isTouch || reducedMotion) return;
+  hero.addEventListener('mousemove', function(e){
+    var r = hero.getBoundingClientRect();
+    var nx = ((e.clientX-r.left)/r.width - .5)*2;
+    var ny = ((e.clientY-r.top)/r.height - .5)*2;
+    cake.style.setProperty('--ry', (nx*10)+'deg');
+    document.querySelectorAll('.float-deco').forEach(function(el){
+      var depth = parseFloat(el.getAttribute('data-depth'))||0.5;
+      el.style.transform = 'translate('+(nx*14*depth)+'px,'+(ny*14*depth)+'px)';
+    });
+    document.querySelectorAll('[data-parallax]').forEach(function(el){
+      var depth = parseFloat(el.getAttribute('data-parallax'))||0.04;
+      el.style.transform = 'translate('+(nx*120*depth)+'px,'+(ny*120*depth)+'px)';
+    });
+  });
+}
+
+/* ---------------- COUNTERS ---------------- */
+function initCounters(){
+  var counters = document.querySelectorAll('.count');
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(!en.isIntersecting) return;
+      io.unobserve(en.target);
+      var el = en.target;
+      var target = parseInt(el.getAttribute('data-count'),10);
+      var suffix = el.getAttribute('data-suffix')||'';
+      var start = performance.now();
+      var dur = reducedMotion ? 1 : 1500;
+      function tick(now){
+        var p = Math.min(1,(now-start)/dur);
+        var eased = 1 - Math.pow(1-p,3);
+        el.textContent = Math.round(eased*target) + suffix;
+        if(p<1) requestAnimationFrame(tick);
+      }
+      requestAnimationFrame(tick);
+    });
+  },{threshold:.4});
+  counters.forEach(function(c){ io.observe(c); });
+}
+
+/* ---------------- MAGNETIC BUTTONS ---------------- */
+function initMagnetic(){
+  if(isTouch) return;
+  document.querySelectorAll('.magnetic').forEach(function(btn){
+    btn.addEventListener('mousemove', function(e){
+      var r = btn.getBoundingClientRect();
+      var dx = (e.clientX - (r.left+r.width/2))*0.28;
+      var dy = (e.clientY - (r.top+r.height/2))*0.28;
+      btn.style.transform = 'translate('+dx+'px,'+dy+'px)';
+    });
+    btn.addEventListener('mouseleave', function(){
+      btn.style.transform = 'translate(0,0)';
+    });
+  });
+}
+
+/* ---------------- RIPPLE ---------------- */
+function initRipple(){
+  document.querySelectorAll('.btn').forEach(function(btn){
+    btn.addEventListener('pointerdown', function(e){
+      var r = btn.getBoundingClientRect();
+      var span = document.createElement('span');
+      var size = Math.max(r.width,r.height);
+      span.className = 'ripple';
+      span.style.width = span.style.height = size+'px';
+      span.style.left = (e.clientX-r.left-size/2)+'px';
+      span.style.top = (e.clientY-r.top-size/2)+'px';
+      btn.appendChild(span);
+      setTimeout(function(){ span.remove(); }, 650);
+    });
+  });
+}
+
+/* ---------------- DATA: products / gallery / testimonials / faq ---------------- */
+var PRODUCTS = [
+  {name:'Velvet Noir', desc:'Belgian dark chocolate, gold leaf finish', price:2400, rating:4.9, badge:'Bestseller', bg:'linear-gradient(160deg,#caa56a33,#7a5c3a22)', deco:'goldleaf', color:'#5A3826'},
+  {name:'Rose Pistachio Dream', desc:'Pistachio sponge, rose cream filling', price:2650, rating:5.0, badge:"Editor's Pick", bg:'linear-gradient(160deg,#d8e3b833,#9cb46a22)', deco:'flower', color:'#7c8f4a'},
+  {name:'Champagne Blush', desc:'Vanilla bean, sparkling berry compote', price:2800, rating:4.8, badge:'New', bg:'linear-gradient(160deg,#f6dee733,#dd9ba822)', deco:'berries', color:'#DD9BA8'},
+  {name:'Salted Caramel Ember', desc:'Caramel ganache, sea salt crunch', price:2500, rating:4.9, badge:'', bg:'linear-gradient(160deg,#e3b27433,#6b3f2222)', deco:'goldleaf', color:'#A9823D'},
+  {name:'Midnight Red Velvet', desc:'Classic red velvet, mascarpone', price:2300, rating:4.7, badge:'', bg:'linear-gradient(160deg,#c5707033,#6f1f2c22)', deco:'flower', color:'#8C1F3A'},
+  {name:'Pearl & Peony Box', desc:'Assorted petits fours, dessert box', price:1800, rating:5.0, badge:'Gifting', bg:'linear-gradient(160deg,#f0e3c933,#c7a25622)', deco:'macaron', color:'#C7A256'}
+];
+
+function starSvg(){ return '<svg viewBox="0 0 24 24"><use href="#ic-star"/></svg>'; }
+
+function renderProducts(){
+  var grid = document.getElementById('bestsellerGrid');
+  var html = '';
+  PRODUCTS.forEach(function(p,i){
+    html += ''+
+    '<article class="product-card reveal" style="--i:'+i+'">'+
+      '<div class="product-thumb" style="background:'+p.bg+'" data-deco="'+p.deco+'" data-color="'+p.color+'">'+
+        (p.badge?'<span class="badge">'+p.badge+'</span>':'')+
+        '<div class="skeleton"></div>'+
+        '<svg style="color:'+p.color+'" viewBox="0 0 40 40"><use href="#deco-'+p.deco+'"/></svg>'+
+      '</div>'+
+      '<div class="product-info">'+
+        '<h3>'+p.name+'</h3>'+
+        '<p>'+p.desc+'</p>'+
+        '<div class="product-meta">'+
+          '<span class="price">₹'+p.price.toLocaleString('en-IN')+'</span>'+
+          '<span class="rating">'+starSvg()+' '+p.rating.toFixed(1)+'</span>'+
+        '</div>'+
+      '</div>'+
+      '<button class="btn btn-dark btn-sm magnetic quick-order" style="width:calc(100% - 44px);" data-name="'+p.name+'">Quick Order</button>'+
+    '</article>';
+  });
+  grid.innerHTML = html;
+
+  var thumbs = grid.querySelectorAll('.product-thumb');
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){
+        setTimeout(function(){ en.target.classList.add('loaded'); }, 280);
+        io.unobserve(en.target);
+      }
+    });
+  },{threshold:.3});
+  thumbs.forEach(function(t){ io.observe(t); });
+
+  grid.querySelectorAll('.quick-order').forEach(function(b){
+    b.addEventListener('click', function(){
+      var name = b.getAttribute('data-name');
+      document.getElementById('cf-message').value = 'I would like to order: '+name;
+      document.getElementById('contact').scrollIntoView({behavior:'smooth'});
+      setTimeout(function(){ document.getElementById('cf-name').focus(); }, 600);
+    });
+  });
+}
+
+var GALLERY = [
+  {title:'Tier Study No. 01 — Gold Leaf', desc:'Smooth buttercream finished with edible gold leaf detailing.', color:'#A9823D', deco:'goldleaf', bg:'#F1E6D5'},
+  {title:'Bloom Study — Rose Garden', desc:'Hand-piped sugar florals in blush and ivory.', color:'#DD9BA8', deco:'flower', bg:'#F8E3E7'},
+  {title:'Macaron Crown', desc:'A coronet of pastel macarons atop a champagne tier.', color:'#C7A256', deco:'macaron', bg:'#F6EDE1'},
+  {title:'Berry Cluster Finish', desc:'Sugared berries cascading over dark ganache.', color:'#8C1F3A', deco:'berries', bg:'#F1E6D5'},
+  {title:'Tier Study No. 04 — Drip Detail', desc:'Hand-poured ganache drip on a three-tier classic.', color:'#7a5c3a', deco:'goldleaf', bg:'#F8E3E7'},
+  {title:'Petal Ruffle Texture', desc:'Cascading ruffled petals in soft blush tones.', color:'#A07D38', deco:'flower', bg:'#F6EDE1'},
+  {title:'Gilded Botanical', desc:'Gold leaf paired with fresh garden botanicals.', color:'#C7A256', deco:'goldleaf', bg:'#F1E6D5'},
+  {title:'Dessert Box Edit', desc:'A curated assortment, boxed and ribboned in gold.', color:'#DD9BA8', deco:'macaron', bg:'#F8E3E7'}
+];
+
+function renderGallery(){
+  var marquee = document.getElementById('marqueeTrack');
+  var mq = '';
+  GALLERY.concat(GALLERY).forEach(function(g){
+    mq += '<div class="marquee-item" style="background:'+g.bg+'"><svg style="color:'+g.color+'" viewBox="0 0 40 40"><use href="#deco-'+g.deco+'"/></svg></div>';
+  });
+  marquee.innerHTML = mq;
+
+  var masonry = document.getElementById('masonryGrid');
+  var heights = [220,280,200,260,230,300,210,250];
+  var html = '';
+  GALLERY.forEach(function(g,i){
+    html += ''+
+    '<div class="masonry-item" style="--mi-bg:'+g.bg+'" data-title="'+g.title+'" data-desc="'+g.desc+'" data-color="'+g.color+'" data-deco="'+g.deco+'" data-bg="'+g.bg+'" tabindex="0" role="button" aria-label="View '+g.title+'">'+
+      '<div class="art" style="--h:'+heights[i % heights.length]+'px;"><svg style="color:'+g.color+'" viewBox="0 0 40 40"><use href="#deco-'+g.deco+'"/></svg></div>'+
+      '<div class="masonry-caption">'+g.title+'</div>'+
+    '</div>';
+  });
+  masonry.innerHTML = html;
+
+  var lightbox = document.getElementById('lightbox');
+  var lbArt = document.getElementById('lightboxArt');
+  var lbTitle = document.getElementById('lightboxTitle');
+  var lbDesc = document.getElementById('lightboxDesc');
+
+  function openLightbox(item){
+    lbArt.style.setProperty('--lb-bg', item.getAttribute('data-bg'));
+    lbArt.innerHTML = '<svg style="color:'+item.getAttribute('data-color')+'" viewBox="0 0 40 40"><use href="#deco-'+item.getAttribute('data-deco')+'"/></svg>';
+    lbTitle.textContent = item.getAttribute('data-title');
+    lbDesc.textContent = item.getAttribute('data-desc');
+    lightbox.classList.add('open');
+  }
+  masonry.querySelectorAll('.masonry-item').forEach(function(item){
+    item.addEventListener('click', function(){ openLightbox(item); });
+    item.addEventListener('keypress', function(e){ if(e.key==='Enter') openLightbox(item); });
+  });
+  document.getElementById('lightboxClose').addEventListener('click', function(){ lightbox.classList.remove('open'); });
+  lightbox.addEventListener('click', function(e){ if(e.target===lightbox) lightbox.classList.remove('open'); });
+  document.addEventListener('keydown', function(e){ if(e.key==='Escape') lightbox.classList.remove('open'); });
+}
+
+var TESTIMONIALS = [
+  {name:'Priya & Arjun', tag:'Wedding', quote:'Our cake was the most photographed thing at the reception — and it tasted even better than it looked.', initials:'PA'},
+  {name:'Meera K.', tag:'40th Birthday', quote:'Velvet Crumbs turned my fortieth into something out of a magazine. Effortless, elegant, unforgettable.', initials:'MK'},
+  {name:'Rohan D.', tag:'Corporate Gala', quote:'White-glove service from sketch to delivery — exactly what we needed for a two-hundred guest event.', initials:'RD'},
+  {name:'Ananya S.', tag:'Anniversary', quote:'They listened, then exceeded every expectation. Worth every rupee, every single time.', initials:'AS'}
+];
+
+function renderTestimonials(){
+  var track = document.getElementById('testimonialTrack');
+  var dotsWrap = document.getElementById('testimonialDots');
+  var html='', dots='';
+  TESTIMONIALS.forEach(function(t,i){
+    html += ''+
+    '<div class="testimonial-slide"><div class="testimonial-card glass">'+
+      '<div class="stars">'+(starSvg()+starSvg()+starSvg()+starSvg()+starSvg())+'</div>'+
+      '<p class="quote">"'+t.quote+'"</p>'+
+      '<div class="testimonial-person">'+
+        '<div class="avatar">'+t.initials+'</div>'+
+        '<div class="who"><strong>'+t.name+'</strong><span>'+t.tag+'</span></div>'+
+      '</div>'+
+    '</div></div>';
+    dots += '<button aria-label="Show testimonial '+(i+1)+'" data-i="'+i+'" class="'+(i===0?'active':'')+'"></button>';
+  });
+  track.innerHTML = html;
+  dotsWrap.innerHTML = dots;
+
+  var idx = 0; var dotsEls = dotsWrap.querySelectorAll('button'); var timer;
+  function go(i){
+    idx = i; track.style.transform = 'translateX(-'+(idx*100)+'%)';
+    dotsEls.forEach(function(d,j){ d.classList.toggle('active', j===idx); });
+  }
+  function next(){ go((idx+1) % TESTIMONIALS.length); }
+  function restart(){ clearInterval(timer); timer = setInterval(next, 5200); }
+  dotsEls.forEach(function(d){ d.addEventListener('click', function(){ go(parseInt(d.getAttribute('data-i'),10)); restart(); }); });
+  if(!reducedMotion) restart();
+
+  var startX=0;
+  track.parentElement.addEventListener('touchstart', function(e){ startX = e.touches[0].clientX; }, {passive:true});
+  track.parentElement.addEventListener('touchend', function(e){
+    var dx = e.changedTouches[0].clientX - startX;
+    if(Math.abs(dx) > 40){ dx<0 ? next() : go((idx-1+TESTIMONIALS.length)%TESTIMONIALS.length); restart(); }
+  }, {passive:true});
+}
+
+var FAQS = [
+  {q:'How far in advance should I order?', a:'For birthdays and small celebrations, 3–5 days is usually enough. For wedding cakes or large tiered designs, we recommend booking 3–4 weeks ahead to allow time for tasting and design revisions.'},
+  {q:'Do you accommodate dietary restrictions?', a:'Yes — we offer eggless, gluten-free, and vegan options across most of our menu. Let us know your requirements when you enquire and we\'ll tailor the recipe accordingly.'},
+  {q:'What areas do you deliver to?', a:'We deliver across Mumbai, with same-day delivery available within a 15km radius of Bandra. Outstation delivery can be arranged for larger events with advance notice.'},
+  {q:'Can I schedule a tasting before my wedding cake?', a:'Absolutely. Wedding clients receive a complimentary tasting session at our atelier, where we walk through flavors, fillings, and design direction together.'},
+  {q:'What is your cancellation and refund policy?', a:'Orders cancelled more than 72 hours before the event receive a full refund minus a small design deposit. Within 72 hours, cakes already in production are non-refundable.'},
+  {q:'Do you really offer same-day delivery?', a:'Yes, for select cakes from our Best Sellers menu, ordered before 1 PM. Fully custom and tiered designs require advance booking.'}
+];
+
+function renderFaq(){
+  var list = document.getElementById('faqList');
+  var html='';
+  FAQS.forEach(function(f,i){
+    html += ''+
+    '<div class="faq-item" data-i="'+i+'">'+
+      '<button class="faq-q" aria-expanded="false">'+f.q+'<span class="plus"></span></button>'+
+      '<div class="faq-answer-wrap"><div class="faq-answer"><p>'+f.a+'</p></div></div>'+
+    '</div>';
+  });
+  list.innerHTML = html;
+  list.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var willOpen = !item.classList.contains('open');
+      list.querySelectorAll('.faq-item').forEach(function(it){
+        it.classList.remove('open');
+        it.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(willOpen){ item.classList.add('open'); btn.setAttribute('aria-expanded','true'); }
+    });
+  });
+}
+
+/* ---------------- CUSTOMIZER ---------------- */
+var FLAVORS = {
+  vanilla:{top:'#FFF7E8',side:'#FBEFD8',shadow:'#E9D3AE',drip:'#D8B978',base:2400},
+  chocolate:{top:'#6B4636',side:'#5A3826',shadow:'#3E2417',drip:'#2E1B14',base:2600},
+  redvelvet:{top:'#9C2B3A',side:'#8C1F3A',shadow:'#5E1426',drip:'#FBEFD8',base:2500},
+  pistachio:{top:'#DCE8B8',side:'#C9DB9E',shadow:'#A9C078',drip:'#E8AFC0',base:2650},
+  caramel:{top:'#E3B274',side:'#D49A57',shadow:'#A9742F',drip:'#6B3F22',base:2550}
+};
+var FLAVOR_LABEL = {vanilla:'Vanilla Bean',chocolate:'Belgian Chocolate',redvelvet:'Red Velvet',pistachio:'Pistachio Rose',caramel:'Salted Caramel'};
+var SIZE_MULT = {6:0.78,8:1,10:1.32};
+var SIZE_LABEL = {6:'6"',8:'8"',10:'10"'};
+var FROSTING_ADD = {smooth:0,drip:120,ruffle:160};
+var FROSTING_LABEL = {smooth:'smooth buttercream',drip:'drip ganache',ruffle:'ruffled petals'};
+var DECO_ADD = {flower:90,goldleaf:140,macaron:160,berries:110};
+var DECO_LABEL = {flower:'fresh florals',goldleaf:'gold leaf',macaron:'macaron crown',berries:'sugared berries'};
+
+function initCustomizer(){
+  var cake = document.getElementById('custCake');
+  var amountEl = document.getElementById('custAmount');
+  var summaryEl = document.getElementById('custSummary');
+  var sceneWrap = cake.closest('.cake-scene');
+
+  var state = {flavor:'vanilla', size:'8', frosting:'drip', deco:['flower','goldleaf']};
+
+  function applyState(){
+    var f = FLAVORS[state.flavor];
+    cake.style.setProperty('--frost-top', f.top);
+    cake.style.setProperty('--frost-side', f.side);
+    cake.style.setProperty('--frost-shadow', f.shadow);
+    cake.style.setProperty('--drip', f.drip);
+
+    cake.classList.remove('style-drip','style-ruffle');
+    if(state.frosting==='drip') cake.classList.add('style-drip');
+    if(state.frosting==='ruffle') cake.classList.add('style-ruffle');
+
+    var scale = SIZE_MULT[state.size];
+    sceneWrap.style.transform = 'scale('+(scale*0.92)+')';
+
+    ['flower','goldleaf','macaron','berries'].forEach(function(k){
+      var el = cake.querySelector('.deco-'+k);
+      if(el) el.classList.toggle('active', state.deco.indexOf(k) !== -1);
+    });
+
+    var price = f.base * scale + FROSTING_ADD[state.frosting];
+    state.deco.forEach(function(d){ price += DECO_ADD[d]; });
+    price = Math.round(price/10)*10;
+    animatePrice(parseInt(amountEl.textContent.replace(/,/g,''),10)||0, price);
+
+    var decoText = state.deco.length ? state.deco.map(function(d){return DECO_LABEL[d];}).join(' &amp; ') : 'a clean, minimal finish';
+    summaryEl.innerHTML = 'Your cake: <strong>'+SIZE_LABEL[state.size]+' '+FLAVOR_LABEL[state.flavor]+'</strong>, '+FROSTING_LABEL[state.frosting]+', '+decoText+'.';
+  }
+
+  function animatePrice(from, to){
+    var start = performance.now(); var dur = reducedMotion?1:500;
+    function tick(now){
+      var p = Math.min(1,(now-start)/dur);
+      var val = Math.round(from + (to-from)*p);
+      amountEl.textContent = val.toLocaleString('en-IN');
+      if(p<1) requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+  }
+
+  document.querySelectorAll('.swatches').forEach(function(group){
+    var key = group.getAttribute('data-group');
+    var multi = group.getAttribute('data-multi') === 'true';
+    group.querySelectorAll('.swatch').forEach(function(btn){
+      btn.addEventListener('click', function(){
+        var val = btn.getAttribute('data-value');
+        if(multi){
+          var idx = state.deco.indexOf(val);
+          if(idx>-1){ state.deco.splice(idx,1); btn.setAttribute('aria-pressed','false'); }
+          else{ state.deco.push(val); btn.setAttribute('aria-pressed','true'); }
+        } else {
+          group.querySelectorAll('.swatch').forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+          btn.setAttribute('aria-pressed','true');
+          state[key] = val;
+        }
+        applyState();
+      });
+    });
+  });
+
+  applyState();
+}
+
+/* ---------------- PROCESS SCROLL LINE ---------------- */
+function initProcessLine(){
+  var track = document.getElementById('processTrack');
+  var fill = document.getElementById('processFill');
+  var steps = document.querySelectorAll('.process-step');
+  var horizontal = window.matchMedia('(min-width:900px)');
+
+  function update(){
+    var r = track.getBoundingClientRect();
+    var vh = window.innerHeight;
+    var total = r.height + vh*0.5;
+    var passed = (vh*0.75) - r.top;
+    var progress = Math.max(0, Math.min(1, passed/total));
+    if(horizontal.matches){ fill.style.width = (progress*100)+'%'; fill.style.height='100%'; }
+    else { fill.style.height = (progress*100)+'%'; fill.style.width='100%'; }
+    steps.forEach(function(s,i){
+      var threshold = i/(steps.length-1);
+      s.classList.toggle('active', progress >= threshold*0.92);
+    });
+  }
+  document.addEventListener('scroll', function(){ requestAnimationFrame(update); }, {passive:true});
+  window.addEventListener('resize', update);
+  update();
+}
+
+/* ---------------- FORM ---------------- */
+function initForm(){
+  var form = document.getElementById('contactForm');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    document.getElementById('formFields').style.display = 'none';
+    document.getElementById('formSuccess').classList.add('show');
+  });
+  var nl = document.getElementById('newsletterForm');
+  nl.addEventListener('submit', function(e){
+    e.preventDefault();
+    document.getElementById('newsletterNote').textContent = "You're on the list — thank you!";
+    nl.querySelector('input').value = '';
+  });
+}
+
+/* ---------------- INIT ---------------- */
+document.getElementById('year').textContent = new Date().getFullYear();
+initLoader();
+initCursor();
+initScrollFx();
+initMobileMenu();
+initParticles();
+initHeroParallax();
+renderProducts();
+renderGallery();
+renderTestimonials();
+renderFaq();
+initCustomizer();
+initProcessLine();
+initForm();
+
+/* run after dynamic content injected */
+initReveal();
+initCounters();
+initMagnetic();
+initRipple();
+
+})();
+</script>
+</body>
+</html>
